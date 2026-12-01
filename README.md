@@ -2,6 +2,9 @@
 
 **Your Farm. Your Future. Powered by AI.**
 
+- **Live Backend (Render):** https://krishisaarithiaibackend.onrender.com
+- **Health Check:** https://krishisaarithiaibackend.onrender.com/api/health
+
 Krishi Saarthi AI is a full-stack Indian AgriTech platform featuring bilingual (English & Hindi) AI guidance, multimodal Crop Doctor screening, explainable Crop Recommendations, Weather Insights, a Farming Planner, Government Scheme Discovery, and a 6-agent **Market Price Analysis System**.
 
 ## Architecture
