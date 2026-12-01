@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ks-forest: #123D2B;
+    --ks-primary: #237A4B;
+    --ks-fresh: #65B96E;
+    --ks-mint: #EAF5EC;
+    --ks-cream: #FAF9F3;
+    --ks-white: #FFFFFF;
+    --ks-dark: #18251E;
+    --ks-muted: #738078;
+    --ks-yellow: #F4C95D;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    background-color: #FAF9F3;
+    color: #18251E;
+  }
+}
+
+.ks-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(18, 61, 43, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -4px rgba(18, 61, 43, 0.06);
+}
+
+.ks-btn-primary {
+  background-color: #237A4B;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+.ks-btn-primary:hover:not(:disabled) {
+  background-color: #123D2B;
+}
+.ks-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
